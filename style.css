@@ -127,3 +127,5 @@ body.light .success-overlay h3 { color: #111; }
   .card { width: 400px; height: 400px; }
   body { align-items: start; padding-top: 20px; }
 }
+.theme-switch { transition: opacity 0.3s ease, transform 0.3s ease; }
+.theme-switch.hide-theme { opacity: 0; transform: translateY(-20px); pointer-events: none; }
