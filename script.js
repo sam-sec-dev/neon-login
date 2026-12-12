@@ -306,3 +306,15 @@ otpInputs.forEach(input => {
     if (e.key === "Enter") { e.preventDefault(); document.getElementById("verify-btn").click(); }
   });
 });
+// HIDE THEME ON SCROLL - MOBILE
+const themeBtnForScroll = document.getElementById("theme-btn");
+let lastScrollY = window.scrollY;
+window.addEventListener("scroll", () => {
+  const currentY = window.scrollY;
+  if (currentY > 80 && currentY > lastScrollY) {
+    themeBtnForScroll.classList.add("hide-theme");
+  } else {
+    themeBtnForScroll.classList.remove("hide-theme");
+  }
+  lastScrollY = currentY;
+});
