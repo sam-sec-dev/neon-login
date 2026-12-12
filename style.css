@@ -103,28 +103,27 @@ body.light a { color: #0066ff; }
 body.light .eye-btn { color: #0066ff; }
 body.light .success-overlay { background: rgba(255,255,255,0.95); }
 body.light .success-overlay h3 { color: #111; }
-@media (max-width: 600px) {
-.scene { width: 94vw; height: 94vw; max-width: 420px; max-height: 420px; }
-.card { width: 84vw; height: 84vw; max-width: 360px; max-height: 360px; }
-.face, .flow-panel, .dashboard { padding: 22px; }
-.face h2, .flow-step h2 { font-size: 19px; }
-.face p, .flow-step p { font-size: 11px; margin: 4px 0 8px; }
-.face input, .flow-step input, .password-box, .error-msg, .caps-msg, .strength-box, .strength-text, button { width: 240px !important; }
-.face input, .flow-step input { height: 42px !important; min-height: 42px !important; font-size: 13px !important; line-height: 42px !important; }
-.password-box { height: 42px !important; min-height: 42px !important; }
-button { height: 42px; font-size: 14px; }
-.face.back { padding-top: 28px; padding-bottom: 28px; }
-.otp-input { width: 42px !important; height: 42px !important; min-height: 42px !important; font-size: 18px !important; line-height: 42px !important; }
-.theme-switch { top: 12px; right: 12px; }
-.logs-box { width: 92vw; }
-.captcha-box { width: 240px; }
+
+/* FIX MOBILE */
+@media (max-width: 700px) {
+  body { display: block; padding: 70px 12px 20px; overflow-x: hidden; }
+  .theme-switch { top: 14px; right: 14px; }
+  .scene { width: 100%; height: auto; min-height: 0; display: block; }
+  .neon-ring, .neon-ring-2 { display: none; }
+  .card { width: 100%; max-width: 420px; height: 640px; margin: 0 auto; }
+  .face, .flow-panel, .dashboard { border-radius: 28px; padding: 28px 18px; justify-content: flex-start; overflow-y: auto; }
+  .face.back { height: auto; min-height: 640px; }
+  .face h2, .flow-step h2 { font-size: 22px; margin-top: 10px; }
+  .face input, .face.back input, .face .password-box input, .flow-step input, .password-box, .error-msg, .caps-msg, .strength-box, .strength-text, button, .captcha-box, .options { width: 100% !important; max-width: 320px; }
+  .captcha-box { justify-content: center; }
+  .captcha-box input { width: 100px !important; }
+  .otp-input { width: 48px !important; height: 48px !important; min-height: 48px !important; }
+  .success-overlay { inset: 10px; border-radius: 28px; }
+  .logs-box { width: 92vw; }
+  .site-footer { margin-top: 16px; }
 }
-@media (max-width: 900px) and (min-height: 600px) {
-.scene { width: 520px; height: 520px; }
-.card { width: 440px; height: 440px; }
-}
-@media (max-height: 700px) {
-.scene { width: 480px; height: 480px; }
-.card { width: 400px; height: 400px; }
-body { align-items: start; padding-top: 20px; }
+@media (max-height: 700px) and (min-width: 701px) {
+  .scene { width: 480px; height: 480px; }
+  .card { width: 400px; height: 400px; }
+  body { align-items: start; padding-top: 20px; }
 }
