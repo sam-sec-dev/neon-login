@@ -129,3 +129,7 @@ body.light .success-overlay h3 { color: #111; }
 }
 .theme-switch { transition: opacity 0.3s ease, transform 0.3s ease; }
 .theme-switch.hide-theme { opacity: 0; transform: translateY(-20px); pointer-events: none; }
+body.light .logs-box { background: #0b1026; color: white; }
+body.light .logs-box h3 { color: #76feff; }
+body.light .log-item { color: #aab4d6; }
+body.light .log-item b { color: #76feff; }
